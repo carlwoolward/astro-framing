@@ -9,6 +9,8 @@
   const defaults = {
     rigs: PRE.defaultRigs.map((r, i) => Object.assign({ id: 'r' + i, on: true }, r)),
     lat: 35, seeing: 2.5,
+    tab: 'targets', payloadRig: '',
+    units: /^en-(US|LR|MM)$/i.test(navigator.language || '') ? 'imperial' : 'metric',
     f: { q: '', cats: ['Messier', 'Caldwell', 'Other'], type: '', minalt: 10, rig: '', level: '', sort: 'size-desc' }
   };
   let S = load();
@@ -26,11 +28,14 @@
     const n = S.rigs.length;
     $('rig-list').innerHTML = S.rigs.map((r, i) => {
       const g = geo(r);
-      return `<div class="rig ${r.on ? '' : 'off'}" data-id="${r.id}" draggable="true">
+      const pl = window.PayloadUI.summary(r);
+      const plLine = pl ? `<div class="spec pl">${esc(pl.text)} · <span class="lv-${pl.level}">${pl.label}</span></div>` : '';
+      const sel = S.tab === 'payload' && r.id === S.payloadRig ? ' sel' : '';
+      return `<div class="rig ${r.on ? '' : 'off'}${sel}" data-id="${r.id}" draggable="true">
         <span class="grip" aria-hidden="true" title="Drag to reorder">⋮⋮</span>
         <label class="switch" title="${r.on ? 'Shown: click to hide this column' : 'Hidden: click to show this column'}">
           <input type="checkbox" ${r.on ? 'checked' : ''} aria-label="Show ${esc(r.name)} column" data-act="toggle"><i></i></label>
-        <div><b>${esc(r.name)}</b><div class="spec">${(g.W / 60).toFixed(2)}° × ${(g.H / 60).toFixed(2)}° · ${g.scale.toFixed(2)}″/px · f/${g.fratio.toFixed(1)}</div></div>
+        <div><b>${esc(r.name)}</b><div class="spec">${(g.W / 60).toFixed(2)}° × ${(g.H / 60).toFixed(2)}° · ${g.scale.toFixed(2)}″/px · f/${g.fratio.toFixed(1)}</div>${plLine}</div>
         <span class="move">
           <button class="btn small" data-act="left" aria-label="Move ${esc(r.name)} left" ${i === 0 ? 'disabled' : ''}>‹</button><button class="btn small" data-act="right" aria-label="Move ${esc(r.name)} right" ${i === n - 1 ? 'disabled' : ''}>›</button>
         </span>
@@ -55,6 +60,7 @@
     if (act === 'toggle') r.on = e.target.checked;
     else if (act === 'del') { if (!confirm(`Remove "${r.name}"?`)) return; S.rigs = S.rigs.filter((x) => x !== r); }
     else if (act === 'edit') return openForm(r);
+    else if (S.tab === 'payload' && !e.target.closest('button,label,input')) { S.payloadRig = r.id; window.PayloadUI.render(); save(); renderRigs(); return; }
     else return;
     save(); refreshAll();
   });
@@ -123,7 +129,7 @@
     $('f-cam').value = r ? (r.camera === 'integrated' ? 'asi294mc' : r.camera) : 'asi2600mc';
     syncForm(!r);
     if (r) { $('f-ap').value = r.aperture; $('f-fl').value = r.focal; $('f-red').value = r.reducer; $('f-pix').value = r.pixel; $('f-w').value = r.w; $('f-h').value = r.h; $('f-name').value = r.name; syncForm(false); }
-    $('f-error').hidden = true; $('rig-form').hidden = false; $('f-scope').focus();
+    $('f-error').hidden = true; $('rig-form').hidden = false; $('rig-form').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); $('f-scope').focus({ preventScroll: true });
   }
   $('add-rig').onclick = () => openForm(null);
   $('f-cancel').onclick = () => { $('rig-form').hidden = true; };
@@ -136,7 +142,11 @@
     const bad = !(r.aperture >= 10 && r.focal >= 20 && r.pixel >= 0.5 && r.w >= 100 && r.h >= 100 && r.reducer >= 0.2);
     if (bad || !name) { $('f-error').textContent = bad ? 'Check the numbers: every field needs a sensible positive value.' : 'Give the rig a name.'; $('f-error').hidden = false; return; }
     r.name = name;
-    if (editing) Object.assign(editing, r); else S.rigs.push(Object.assign({ id: 'r' + Date.now(), on: true }, r));
+    if (editing) {
+      const prev = { scope: editing.scope, camera: editing.camera, reducer: editing.reducer };
+      Object.assign(editing, r);
+      window.PayloadUI.onRigEdited(editing, prev);
+    } else S.rigs.push(Object.assign({ id: 'r' + Date.now(), on: true }, r));
     $('rig-form').hidden = true; save(); refreshAll();
   });
 
@@ -266,6 +276,29 @@
     .map(([k, t]) => `<span><i style="background:${COLORS[k]}"></i>${t}</span>`).join('');
   $('minalt').addEventListener('input', () => { $('minalt-o').textContent = $('minalt').value + '°'; });
 
-  function refreshAll() { renderRigs(); renderList(); $('minalt-o').textContent = S.f.minalt + '°'; }
+  // ---------- tabs ----------
+  function showTab(tab) {
+    S.tab = tab;
+    document.querySelectorAll('.tabs [role=tab]').forEach((b) => {
+      const on = b.dataset.tab === tab;
+      b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
+    });
+    $('targets-view').hidden = tab !== 'targets';
+    $('payload-view').hidden = tab !== 'payload';
+    document.querySelectorAll('.targets-only').forEach((el) => (el.hidden = tab !== 'targets'));
+    $('rig-hint').textContent = tab === 'payload' ? 'Click a rig to check it on the mount.' : 'Each enabled rig is a column in the list.';
+  }
+  document.querySelectorAll('.tabs [role=tab]').forEach((b) => b.addEventListener('click', () => { showTab(b.dataset.tab); window.PayloadUI.render(); save(); renderRigs(); }));
+  document.querySelector('.tabs').addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+    const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
+    const i = tabs.findIndex((b) => b.dataset.tab === S.tab);
+    const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+    next.click(); next.focus();
+  });
+
+  function refreshAll() { window.PayloadUI.render(); renderRigs(); renderList(); $('minalt-o').textContent = S.f.minalt + '°'; }
+  window.PayloadUI.init({ state: () => S, save, renderRigs, openForm });
+  showTab(S.tab === 'payload' ? 'payload' : 'targets');
   refreshAll();
 })();
