@@ -6,6 +6,7 @@ A small web app that rates every Messier and Caldwell object (plus popular extra
 - Add your own rigs from presets or custom specs (aperture, focal length, reducer, pixel size, resolution)
 - Filters: search, catalog, object type, minimum altitude for your latitude, "fits well on rig X", sorting
 - Click a target for framing previews: the object drawn inside each rig's field, with mosaic panels when it doesn't fit
+- **Mount & payload** tab: add up each rig's weight (scope, reducer, camera, guide scope or OAG, guide camera, ASIAIR, focuser, rotator, filters, dew heaters, power, dovetails…) and check it against a mount for payload, tracking precision and guiding setup, in kg or lb
 - Rigs and settings are saved in the browser (localStorage)
 
 ## Run it
@@ -20,6 +21,7 @@ python3 -m http.server 8000   # then open http://localhost:8000
 
 ```
 node tests/fit.test.js
+node tests/payload.test.js
 ```
 
 ## Regenerating the data
@@ -37,6 +39,9 @@ python build_data.py   # -> ../data/objects.json, ../data/objects.js, ../img/thu
 index.html          page shell
 css/styles.css      styles (dark theme, responsive; stacks rig cells under 760px)
 js/fit.js           pure framing/suitability logic (no DOM; also runs in Node)
+js/payload-calc.js  pure mount/payload logic (no DOM; also runs in Node)
+js/payload.js       UI: Mount & payload tab
+css/payload.css     styles for the Mount & payload tab
 js/app.js           UI: rigs, form, filters, list, framing previews
 data/objects.js     generated catalog (window.OBJECTS)
 data/presets.js     scope/camera presets + default rigs (hand-edited)

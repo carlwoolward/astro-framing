@@ -1,3 +1,4 @@
+[hidden]{display:none!important}
 :root{--bg:#0e0f12;--panel:#16171b;--line:#2a2b31;--text:#ecebe6;--sub:#aaa8a0;--muted:#7d7b75;--accent:#5b9cf0;
 --sweet:#0ca30c;--good:#1baf7a;--fair:#eda100;--tight:#ec835a;--mosaic:#d03b3b;--poor:#58575a;--rigs:5}
 *{box-sizing:border-box}
@@ -64,3 +65,14 @@ footer{padding:16px 20px 30px}
   .cells{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px 10px}
   .cell .rn{display:block}
 }
+/* tabs + rig payload summary (shared with the Mount & payload view) */
+:root{--lv-excellent:#3fb984;--lv-good:#58a6ff;--lv-marginal:#e3b341;--lv-poor:#f06464}
+.lv-excellent{--lv:var(--lv-excellent)}.lv-good{--lv:var(--lv-good)}.lv-marginal{--lv:var(--lv-marginal)}.lv-poor{--lv:var(--lv-poor)}
+.rig .spec.pl span{color:var(--lv);font-weight:600}
+.rig.sel{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+#rig-hint{font-weight:400;margin-left:8px}
+.tabs{display:flex;gap:4px;margin:14px 20px 0;border-bottom:1px solid var(--line)}
+.tabs [role=tab]{background:none;border:0;border-bottom:2px solid transparent;color:var(--sub);font:inherit;font-size:15px;padding:8px 14px;cursor:pointer;margin-bottom:-1px}
+.tabs [role=tab]:hover{color:var(--text)}
+.tabs [role=tab][aria-selected=true]{color:var(--text);border-bottom-color:var(--accent);font-weight:600}
+.tabs [role=tab]:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:4px}
