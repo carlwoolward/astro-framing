@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Framing Finder: which targets suit your rig</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Framing Finder</h1>
+    <p class="sub">Every Messier and Caldwell object plus popular extras, rated for how well it frames on your telescope and camera.</p>
+  </div>
+  <div class="settings">
+    <label>Latitude <input id="lat" type="number" step="0.5" min="-90" max="90"> °</label>
+    <label>Seeing <input id="seeing" type="number" step="0.1" min="0.5" max="6"> ″</label>
+  </div>
+</header>
+
+<section class="panel" aria-labelledby="rigs-h">
+  <div class="panel-head">
+    <h2 id="rigs-h">Your rigs</h2>
+    <button id="add-rig" class="btn">Add rig</button>
+  </div>
+  <div id="rig-list" class="rig-list"></div>
+  <form id="rig-form" class="rig-form" hidden>
+    <div class="grid">
+      <label>Telescope <select id="f-scope"></select></label>
+      <label class="custom-scope">Aperture (mm) <input id="f-ap" type="number" min="10" step="1"></label>
+      <label class="custom-scope">Focal length (mm) <input id="f-fl" type="number" min="20" step="1"></label>
+      <label class="not-smart">Reducer / flattener <input id="f-red" type="number" min="0.2" max="3" step="0.01" value="1"></label>
+      <label class="not-smart">Camera <select id="f-cam"></select></label>
+      <label class="custom-cam">Pixel size (µm) <input id="f-pix" type="number" min="0.5" step="0.01"></label>
+      <label class="custom-cam">Width (px) <input id="f-w" type="number" min="100" step="1"></label>
+      <label class="custom-cam">Height (px) <input id="f-h" type="number" min="100" step="1"></label>
+      <label>Name <input id="f-name" type="text" placeholder="RedCat 51 + 2600MC"></label>
+    </div>
+    <p id="f-preview" class="muted"></p>
+    <p id="f-error" class="error" hidden></p>
+    <div class="actions"><button type="submit" class="btn primary">Save rig</button><button type="button" id="f-cancel" class="btn">Cancel</button></div>
+  </form>
+</section>
+
+<section class="panel filters" aria-label="Filters">
+  <input id="q" type="search" placeholder="Search M42, Rosette, NGC 7000…">
+  <div class="chips" id="cat-chips"></div>
+  <select id="type"><option value="">All types</option></select>
+  <label class="inline">Min. altitude <input id="minalt" type="range" min="0" max="60" step="5"> <span id="minalt-o"></span></label>
+  <select id="fits-rig"><option value="">Any rig</option></select>
+  <select id="fits-level">
+    <option value="">Any fit</option>
+    <option value="sweet">Sweet spot only</option>
+    <option value="good">Sweet or good</option>
+    <option value="fair">Fair or better</option>
+  </select>
+  <select id="sort">
+    <option value="size-desc">Largest first</option>
+    <option value="size-asc">Smallest first</option>
+    <option value="catalog">Catalog number</option>
+    <option value="name">Name</option>
+    <option value="best">Best fit on chosen rig</option>
+  </select>
+  <span id="count" class="muted"></span>
+</section>
+
+<div class="legend" id="legend"></div>
+<div id="list-head" class="row head"></div>
+<main id="list"></main>
+
+<footer class="muted">Thumbnails are stylised illustrations, not photographs and not to scale. Sizes are approximate imaging extent (OpenNGC plus hand corrections).
+Fit uses frame fill for large objects and resolvable detail (pixel scale, seeing, aperture) for small ones.</footer>
+
+<script src="data/objects.js"></script>
+<script src="data/presets.js"></script>
+<script src="js/fit.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

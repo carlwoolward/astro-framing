@@ -1,0 +1,2442 @@
+[
+{
+"id": "M1",
+"name": "Crab",
+"cat": "M1 \u00b7 NGC 1952",
+"maj": 7,
+"mnr": 5,
+"dec": 22.01447222222222,
+"ra": 5.575547222222222,
+"type": "SNR"
+},
+{
+"id": "M2",
+"name": "M2",
+"cat": "M2 \u00b7 NGC 7089",
+"maj": 8.4,
+"mnr": null,
+"dec": -0.8233055555555555,
+"ra": 21.557502777777778,
+"type": "Globular"
+},
+{
+"id": "M3",
+"name": "M3",
+"cat": "M3 \u00b7 NGC 5272",
+"maj": 16.2,
+"mnr": null,
+"dec": 28.375444444444447,
+"ra": 13.703119444444443,
+"type": "Globular"
+},
+{
+"id": "M4",
+"name": "M4",
+"cat": "M4 \u00b7 NGC 6121",
+"maj": 28.2,
+"mnr": null,
+"dec": -26.52552777777778,
+"ra": 16.393166666666666,
+"type": "Globular"
+},
+{
+"id": "M5",
+"name": "M5",
+"cat": "M5 \u00b7 NGC 5904",
+"maj": 15.0,
+"mnr": null,
+"dec": 2.082694444444445,
+"ra": 15.309375000000001,
+"type": "Globular"
+},
+{
+"id": "M6",
+"name": "Butterfly Cl.",
+"cat": "M6 \u00b7 NGC 6405",
+"maj": 25,
+"mnr": 25,
+"dec": -32.25416666666667,
+"ra": 17.672430555555557,
+"type": "Open cluster"
+},
+{
+"id": "M7",
+"name": "Ptolemy's",
+"cat": "M7 \u00b7 NGC 6475",
+"maj": 80,
+"mnr": 80,
+"dec": -34.792833333333334,
+"ra": 17.89755,
+"type": "Open cluster"
+},
+{
+"id": "M8",
+"name": "Lagoon",
+"cat": "M8 \u00b7 NGC 6523",
+"maj": 90,
+"mnr": 40,
+"dec": -24.380166666666668,
+"ra": 18.06146388888889,
+"type": "Nebula"
+},
+{
+"id": "M9",
+"name": "M9",
+"cat": "M9 \u00b7 NGC 6333",
+"maj": 6.9,
+"mnr": null,
+"dec": -18.51625,
+"ra": 17.31993888888889,
+"type": "Globular"
+},
+{
+"id": "M10",
+"name": "M10",
+"cat": "M10 \u00b7 NGC 6254",
+"maj": 9.3,
+"mnr": null,
+"dec": -4.099333333333333,
+"ra": 16.95249722222222,
+"type": "Globular"
+},
+{
+"id": "M11",
+"name": "Wild Duck",
+"cat": "M11 \u00b7 NGC 6705",
+"maj": 9.0,
+"mnr": null,
+"dec": -6.270027777777778,
+"ra": 18.85166388888889,
+"type": "Open cluster"
+},
+{
+"id": "M12",
+"name": "M12",
+"cat": "M12 \u00b7 NGC 6218",
+"maj": 11.1,
+"mnr": null,
+"dec": -1.9478333333333333,
+"ra": 16.787366666666667,
+"type": "Globular"
+},
+{
+"id": "M13",
+"name": "Hercules Cluster",
+"cat": "M13 \u00b7 NGC 6205",
+"maj": 16.5,
+"mnr": null,
+"dec": 36.46130555555556,
+"ra": 16.694897222222224,
+"type": "Globular"
+},
+{
+"id": "M14",
+"name": "M14",
+"cat": "M14 \u00b7 NGC 6402",
+"maj": 9.9,
+"mnr": null,
+"dec": -3.2459166666666666,
+"ra": 17.62671111111111,
+"type": "Globular"
+},
+{
+"id": "M15",
+"name": "M15",
+"cat": "M15 \u00b7 NGC 7078",
+"maj": 11.1,
+"mnr": null,
+"dec": 12.166833333333333,
+"ra": 21.49955,
+"type": "Globular"
+},
+{
+"id": "M16",
+"name": "Eagle",
+"cat": "M16 \u00b7 NGC 6611",
+"maj": 35,
+"mnr": 28,
+"dec": -13.807222222222222,
+"ra": 18.313380555555558,
+"type": "Nebula"
+},
+{
+"id": "M17",
+"name": "Omega",
+"cat": "M17 \u00b7 NGC 6618",
+"maj": 46,
+"mnr": 37,
+"dec": -16.17152777777778,
+"ra": 18.346419444444443,
+"type": "Nebula"
+},
+{
+"id": "M18",
+"name": "M18",
+"cat": "M18 \u00b7 NGC 6613",
+"maj": 6.0,
+"mnr": null,
+"dec": -17.101972222222223,
+"ra": 18.33291388888889,
+"type": "Open cluster"
+},
+{
+"id": "M19",
+"name": "M19",
+"cat": "M19 \u00b7 NGC 6273",
+"maj": 7.5,
+"mnr": null,
+"dec": -26.267944444444442,
+"ra": 17.0438,
+"type": "Globular"
+},
+{
+"id": "M20",
+"name": "Trifid",
+"cat": "M20 \u00b7 NGC 6514",
+"maj": 28,
+"mnr": 28,
+"dec": -22.971888888888888,
+"ra": 18.045030555555556,
+"type": "Nebula"
+},
+{
+"id": "M21",
+"name": "M21",
+"cat": "M21 \u00b7 NGC 6531",
+"maj": 6.0,
+"mnr": null,
+"dec": -22.490055555555557,
+"ra": 18.070402777777776,
+"type": "Open cluster"
+},
+{
+"id": "M22",
+"name": "M22",
+"cat": "M22 \u00b7 NGC 6656",
+"maj": 12.6,
+"mnr": null,
+"dec": -23.903416666666665,
+"ra": 18.606722222222224,
+"type": "Globular"
+},
+{
+"id": "M23",
+"name": "M23",
+"cat": "M23 \u00b7 NGC 6494",
+"maj": 16.8,
+"mnr": null,
+"dec": -18.985333333333333,
+"ra": 17.951325,
+"type": "Open cluster"
+},
+{
+"id": "M24",
+"name": "Sgr Star Cloud",
+"cat": "M24 \u00b7 IC4715",
+"maj": 90,
+"mnr": 45,
+"dec": -18.514555555555557,
+"ra": 18.282255555555555,
+"type": "Star"
+},
+{
+"id": "M25",
+"name": "M25",
+"cat": "M25 \u00b7 IC4725",
+"maj": 14.1,
+"mnr": null,
+"dec": -19.114944444444447,
+"ra": 18.529658333333334,
+"type": "Open cluster"
+},
+{
+"id": "M26",
+"name": "M26",
+"cat": "M26 \u00b7 NGC 6694",
+"maj": 6.0,
+"mnr": null,
+"dec": -9.38361111111111,
+"ra": 18.755183333333335,
+"type": "Open cluster"
+},
+{
+"id": "M27",
+"name": "Dumbbell",
+"cat": "M27 \u00b7 NGC 6853",
+"maj": 8,
+"mnr": 5.7,
+"dec": 22.721027777777778,
+"ra": 19.99343888888889,
+"type": "Planetary"
+},
+{
+"id": "M28",
+"name": "M28",
+"cat": "M28 \u00b7 NGC 6626",
+"maj": 5.1,
+"mnr": null,
+"dec": -24.869833333333332,
+"ra": 18.40913611111111,
+"type": "Globular"
+},
+{
+"id": "M29",
+"name": "M29",
+"cat": "M29 \u00b7 NGC 6913",
+"maj": 3.6,
+"mnr": null,
+"dec": 38.50766666666667,
+"ra": 20.399380555555556,
+"type": "Open cluster"
+},
+{
+"id": "M30",
+"name": "M30",
+"cat": "M30 \u00b7 NGC 7099",
+"maj": 9.0,
+"mnr": null,
+"dec": -23.179083333333335,
+"ra": 21.672783333333335,
+"type": "Globular"
+},
+{
+"id": "M31",
+"name": "Andromeda",
+"cat": "M31 \u00b7 NGC 224",
+"maj": 190,
+"mnr": 60,
+"dec": 41.26905555555555,
+"ra": 0.7123194444444444,
+"type": "Galaxy"
+},
+{
+"id": "M32",
+"name": "M32",
+"cat": "M32 \u00b7 NGC 221",
+"maj": 7.74,
+"mnr": 4.86,
+"dec": 40.86527777777778,
+"ra": 0.7116194444444444,
+"type": "Galaxy"
+},
+{
+"id": "M33",
+"name": "Triangulum",
+"cat": "M33 \u00b7 NGC 598",
+"maj": 70,
+"mnr": 42,
+"dec": 30.66022222222222,
+"ra": 1.5641361111111112,
+"type": "Galaxy"
+},
+{
+"id": "M34",
+"name": "M34",
+"cat": "M34 \u00b7 NGC 1039",
+"maj": 22.5,
+"mnr": null,
+"dec": 42.74613888888889,
+"ra": 2.702055555555556,
+"type": "Open cluster"
+},
+{
+"id": "M35",
+"name": "M35",
+"cat": "M35 \u00b7 NGC 2168",
+"maj": 28,
+"mnr": 28,
+"dec": 24.338638888888887,
+"ra": 6.151405555555556,
+"type": "Open cluster"
+},
+{
+"id": "M36",
+"name": "Pinwheel Cl.",
+"cat": "M36 \u00b7 NGC 1960",
+"maj": 7.2,
+"mnr": null,
+"dec": 34.14075,
+"ra": 5.604927777777777,
+"type": "Open cluster"
+},
+{
+"id": "M37",
+"name": "M37",
+"cat": "M37 \u00b7 NGC 2099",
+"maj": 11.4,
+"mnr": null,
+"dec": 32.553,
+"ra": 5.871763888888889,
+"type": "Open cluster"
+},
+{
+"id": "M38",
+"name": "Starfish Cl.",
+"cat": "M38 \u00b7 NGC 1912",
+"maj": 9.6,
+"mnr": null,
+"dec": 35.85491666666667,
+"ra": 5.478469444444444,
+"type": "Open cluster"
+},
+{
+"id": "M39",
+"name": "M39",
+"cat": "M39 \u00b7 NGC 7092",
+"maj": 32,
+"mnr": 32,
+"dec": 48.43816666666666,
+"ra": 21.530088888888887,
+"type": "Open cluster"
+},
+{
+"id": "M40",
+"name": "Winnecke 4",
+"cat": "M40 \u00b7 M040",
+"maj": 0.8,
+"mnr": 0.8,
+"dec": 58.08444444444444,
+"ra": 12.37113888888889,
+"type": "Star"
+},
+{
+"id": "M41",
+"name": "M41",
+"cat": "M41 \u00b7 NGC 2287",
+"maj": 38,
+"mnr": 38,
+"dec": -20.75422222222222,
+"ra": 6.76665,
+"type": "Open cluster"
+},
+{
+"id": "M42",
+"name": "Orion Nebula",
+"cat": "M42 \u00b7 NGC 1976",
+"maj": 85,
+"mnr": 60,
+"dec": -5.389666666666666,
+"ra": 5.587911111111111,
+"type": "Nebula"
+},
+{
+"id": "M43",
+"name": "De Mairan's",
+"cat": "M43 \u00b7 NGC 1982",
+"maj": 20,
+"mnr": 15,
+"dec": -5.2674722222222226,
+"ra": 5.5920499999999995,
+"type": "Nebula"
+},
+{
+"id": "M44",
+"name": "Beehive",
+"cat": "M44 \u00b7 NGC 2632",
+"maj": 95,
+"mnr": 95,
+"dec": 19.672055555555556,
+"ra": 8.672833333333333,
+"type": "Open cluster"
+},
+{
+"id": "M45",
+"name": "Pleiades",
+"cat": "M45 \u00b7 Mel022",
+"maj": 110,
+"mnr": 110,
+"dec": 24.105277777777783,
+"ra": 3.7912777777777777,
+"type": "Open cluster"
+},
+{
+"id": "M46",
+"name": "M46",
+"cat": "M46 \u00b7 NGC 2437",
+"maj": 21.0,
+"mnr": null,
+"dec": -14.81,
+"ra": 7.6963388888888895,
+"type": "Open cluster"
+},
+{
+"id": "M47",
+"name": "M47",
+"cat": "M47 \u00b7 NGC 2422",
+"maj": 30,
+"mnr": 30,
+"dec": -14.482611111111112,
+"ra": 7.609727777777778,
+"type": "Open cluster"
+},
+{
+"id": "M48",
+"name": "M48",
+"cat": "M48 \u00b7 NGC 2548",
+"maj": 28.2,
+"mnr": null,
+"dec": -5.750444444444445,
+"ra": 8.228661111111112,
+"type": "Open cluster"
+},
+{
+"id": "M49",
+"name": "M49",
+"cat": "M49 \u00b7 NGC 4472",
+"maj": 10.21,
+"mnr": 8.38,
+"dec": 8.000472222222223,
+"ra": 12.496322222222222,
+"type": "Galaxy"
+},
+{
+"id": "M50",
+"name": "Heart-shaped Cl.",
+"cat": "M50 \u00b7 NGC 2323",
+"maj": 14.1,
+"mnr": null,
+"dec": -8.364027777777778,
+"ra": 7.044575,
+"type": "Open cluster"
+},
+{
+"id": "M51",
+"name": "Whirlpool",
+"cat": "M51 \u00b7 NGC 5194",
+"maj": 13.71,
+"mnr": 11.67,
+"dec": 47.195166666666665,
+"ra": 13.497974999999999,
+"type": "Galaxy"
+},
+{
+"id": "M52",
+"name": "M52",
+"cat": "M52 \u00b7 NGC 7654",
+"maj": 9.9,
+"mnr": null,
+"dec": 61.593166666666676,
+"ra": 23.413444444444444,
+"type": "Open cluster"
+},
+{
+"id": "M53",
+"name": "M53",
+"cat": "M53 \u00b7 NGC 5024",
+"maj": 9.0,
+"mnr": null,
+"dec": 18.16911111111111,
+"ra": 13.215341666666665,
+"type": "Globular"
+},
+{
+"id": "M54",
+"name": "M54",
+"cat": "M54 \u00b7 NGC 6715",
+"maj": 5.1,
+"mnr": null,
+"dec": -30.478499999999997,
+"ra": 18.917575000000003,
+"type": "Globular"
+},
+{
+"id": "M55",
+"name": "M55",
+"cat": "M55 \u00b7 NGC 6809",
+"maj": 12.0,
+"mnr": null,
+"dec": -30.962083333333332,
+"ra": 19.6665,
+"type": "Globular"
+},
+{
+"id": "M56",
+"name": "M56",
+"cat": "M56 \u00b7 NGC 6779",
+"maj": 5.8,
+"mnr": null,
+"dec": 30.1845,
+"ra": 19.276530555555553,
+"type": "Globular"
+},
+{
+"id": "M57",
+"name": "Ring",
+"cat": "M57 \u00b7 NGC 6720",
+"maj": 1.4,
+"mnr": 1,
+"dec": 33.02858333333333,
+"ra": 18.893058333333332,
+"type": "Planetary"
+},
+{
+"id": "M58",
+"name": "M58",
+"cat": "M58 \u00b7 NGC 4579",
+"maj": 5.01,
+"mnr": 3.84,
+"dec": 11.818194444444444,
+"ra": 12.628755555555555,
+"type": "Galaxy"
+},
+{
+"id": "M59",
+"name": "M59",
+"cat": "M59 \u00b7 NGC 4621",
+"maj": 4.55,
+"mnr": 3.21,
+"dec": 11.647027777777778,
+"ra": 12.700622222222222,
+"type": "Galaxy"
+},
+{
+"id": "M60",
+"name": "M60",
+"cat": "M60 \u00b7 NGC 4649",
+"maj": 6.78,
+"mnr": 5.45,
+"dec": 11.552694444444445,
+"ra": 12.727772222222223,
+"type": "Galaxy"
+},
+{
+"id": "M61",
+"name": "M61",
+"cat": "M61 \u00b7 NGC 4303",
+"maj": 6.89,
+"mnr": 6.56,
+"dec": 4.473638888888889,
+"ra": 12.36525,
+"type": "Galaxy"
+},
+{
+"id": "M62",
+"name": "M62",
+"cat": "M62 \u00b7 NGC 6266",
+"maj": 7.8,
+"mnr": null,
+"dec": -30.112361111111113,
+"ra": 17.020166666666665,
+"type": "Globular"
+},
+{
+"id": "M63",
+"name": "Sunflower",
+"cat": "M63 \u00b7 NGC 5055",
+"maj": 11.83,
+"mnr": 7.16,
+"dec": 42.02927777777778,
+"ra": 13.263702777777779,
+"type": "Galaxy"
+},
+{
+"id": "M64",
+"name": "Black Eye",
+"cat": "M64 \u00b7 NGC 4826",
+"maj": 10.52,
+"mnr": 5.33,
+"dec": 21.682972222222222,
+"ra": 12.945455555555556,
+"type": "Galaxy"
+},
+{
+"id": "M65",
+"name": "M65",
+"cat": "M65 \u00b7 NGC 3623",
+"maj": 7.64,
+"mnr": 1.97,
+"dec": 13.092361111111112,
+"ra": 11.315533333333335,
+"type": "Galaxy"
+},
+{
+"id": "M66",
+"name": "M66",
+"cat": "M66 \u00b7 NGC 3627",
+"maj": 10.28,
+"mnr": 4.61,
+"dec": 12.991527777777778,
+"ra": 11.33748888888889,
+"type": "Galaxy"
+},
+{
+"id": "M67",
+"name": "M67",
+"cat": "M67 \u00b7 NGC 2682",
+"maj": 33.0,
+"mnr": null,
+"dec": 11.811944444444444,
+"ra": 8.855591666666667,
+"type": "Open cluster"
+},
+{
+"id": "M68",
+"name": "M68",
+"cat": "M68 \u00b7 NGC 4590",
+"maj": 6.6,
+"mnr": null,
+"dec": -26.74302777777778,
+"ra": 12.657780555555556,
+"type": "Globular"
+},
+{
+"id": "M69",
+"name": "M69",
+"cat": "M69 \u00b7 NGC 6637",
+"maj": 5.7,
+"mnr": null,
+"dec": -32.347972222222225,
+"ra": 18.523119444444443,
+"type": "Globular"
+},
+{
+"id": "M70",
+"name": "M70",
+"cat": "M70 \u00b7 NGC 6681",
+"maj": 6.6,
+"mnr": null,
+"dec": -32.291888888888884,
+"ra": 18.720177777777778,
+"type": "Globular"
+},
+{
+"id": "M71",
+"name": "M71",
+"cat": "M71 \u00b7 NGC 6838",
+"maj": 6.9,
+"mnr": null,
+"dec": 18.778388888888887,
+"ra": 19.896141666666665,
+"type": "Globular"
+},
+{
+"id": "M72",
+"name": "M72",
+"cat": "M72 \u00b7 NGC 6981",
+"maj": 4.5,
+"mnr": null,
+"dec": -12.537055555555556,
+"ra": 20.89108611111111,
+"type": "Globular"
+},
+{
+"id": "M73",
+"name": "M73 asterism",
+"cat": "M73 \u00b7 NGC 6994",
+"maj": 2.8,
+"mnr": 2.8,
+"dec": -12.6355,
+"ra": 20.982213888888886,
+"type": "Other"
+},
+{
+"id": "M74",
+"name": "Phantom",
+"cat": "M74 \u00b7 NGC 628",
+"maj": 9.89,
+"mnr": 9.33,
+"dec": 15.783666666666669,
+"ra": 1.6115972222222223,
+"type": "Galaxy"
+},
+{
+"id": "M75",
+"name": "M75",
+"cat": "M75 \u00b7 NGC 6864",
+"maj": 3.6,
+"mnr": null,
+"dec": -21.922222222222224,
+"ra": 20.101344444444447,
+"type": "Globular"
+},
+{
+"id": "M76",
+"name": "Little Dumbbell",
+"cat": "M76 \u00b7 NGC 650",
+"maj": 2.7,
+"mnr": 1.8,
+"dec": 51.575472222222224,
+"ra": 1.7054694444444445,
+"type": "Planetary"
+},
+{
+"id": "M77",
+"name": "Cetus A",
+"cat": "M77 \u00b7 NGC 1068",
+"maj": 6.11,
+"mnr": 5.61,
+"dec": -0.013277777777777779,
+"ra": 2.7113083333333337,
+"type": "Galaxy"
+},
+{
+"id": "M78",
+"name": "M78 reflection",
+"cat": "M78 \u00b7 NGC 2068",
+"maj": 8,
+"mnr": 6,
+"dec": 0.07930555555555556,
+"ra": 5.779394444444445,
+"type": "Nebula"
+},
+{
+"id": "M79",
+"name": "M79",
+"cat": "M79 \u00b7 NGC 1904",
+"maj": 7.2,
+"mnr": null,
+"dec": -24.52422222222222,
+"ra": 5.402941666666667,
+"type": "Globular"
+},
+{
+"id": "M80",
+"name": "M80",
+"cat": "M80 \u00b7 NGC 6093",
+"maj": 5.7,
+"mnr": null,
+"dec": -22.975111111111108,
+"ra": 16.284030555555557,
+"type": "Globular"
+},
+{
+"id": "M81",
+"name": "Bode's",
+"cat": "M81 \u00b7 NGC 3031",
+"maj": 21.63,
+"mnr": 11.25,
+"dec": 69.06530555555555,
+"ra": 9.925880555555555,
+"type": "Galaxy"
+},
+{
+"id": "M82",
+"name": "Cigar",
+"cat": "M82 \u00b7 NGC 3034",
+"maj": 10.99,
+"mnr": 5.11,
+"dec": 69.6793888888889,
+"ra": 9.931313888888889,
+"type": "Galaxy"
+},
+{
+"id": "M83",
+"name": "Southern Pinwheel",
+"cat": "M83 \u00b7 NGC 5236",
+"maj": 13.61,
+"mnr": 13.21,
+"dec": -29.86541666666667,
+"ra": 13.616930555555555,
+"type": "Galaxy"
+},
+{
+"id": "M84",
+"name": "M84",
+"cat": "M84 \u00b7 NGC 4374",
+"maj": 7.41,
+"mnr": 6.44,
+"dec": 12.886972222222221,
+"ra": 12.417705555555555,
+"type": "Galaxy"
+},
+{
+"id": "M85",
+"name": "M85",
+"cat": "M85 \u00b7 NGC 4382",
+"maj": 6.95,
+"mnr": 5.35,
+"dec": 18.1915,
+"ra": 12.423363888888888,
+"type": "Galaxy"
+},
+{
+"id": "M86",
+"name": "M86",
+"cat": "M86 \u00b7 NGC 4406",
+"maj": 11.53,
+"mnr": 8.43,
+"dec": 12.946222222222222,
+"ra": 12.436594444444445,
+"type": "Galaxy"
+},
+{
+"id": "M87",
+"name": "Virgo A",
+"cat": "M87 \u00b7 NGC 4486",
+"maj": 7.11,
+"mnr": 6.67,
+"dec": 12.39111111111111,
+"ra": 12.513727777777778,
+"type": "Galaxy"
+},
+{
+"id": "M88",
+"name": "M88",
+"cat": "M88 \u00b7 NGC 4501",
+"maj": 8.65,
+"mnr": 4.38,
+"dec": 14.420388888888889,
+"ra": 12.533100000000001,
+"type": "Galaxy"
+},
+{
+"id": "M89",
+"name": "M89",
+"cat": "M89 \u00b7 NGC 4552",
+"maj": 8.13,
+"mnr": 8.0,
+"dec": 12.556333333333335,
+"ra": 12.594391666666667,
+"type": "Galaxy"
+},
+{
+"id": "M90",
+"name": "M90",
+"cat": "M90 \u00b7 NGC 4569",
+"maj": 9.12,
+"mnr": 3.82,
+"dec": 13.162944444444445,
+"ra": 12.613830555555555,
+"type": "Galaxy"
+},
+{
+"id": "M91",
+"name": "M91",
+"cat": "M91 \u00b7 NGC 4548",
+"maj": 5.55,
+"mnr": 4.52,
+"dec": 14.496333333333332,
+"ra": 12.590680555555556,
+"type": "Galaxy"
+},
+{
+"id": "M92",
+"name": "M92",
+"cat": "M92 \u00b7 NGC 6341",
+"maj": 14.4,
+"mnr": null,
+"dec": 43.13652777777778,
+"ra": 17.285352777777778,
+"type": "Globular"
+},
+{
+"id": "M93",
+"name": "M93",
+"cat": "M93 \u00b7 NGC 2447",
+"maj": 15.0,
+"mnr": null,
+"dec": -23.853083333333334,
+"ra": 7.741452777777778,
+"type": "Open cluster"
+},
+{
+"id": "M94",
+"name": "Croc's Eye",
+"cat": "M94 \u00b7 NGC 4736",
+"maj": 7.74,
+"mnr": 6.68,
+"dec": 41.120444444444445,
+"ra": 12.848072222222223,
+"type": "Galaxy"
+},
+{
+"id": "M95",
+"name": "M95",
+"cat": "M95 \u00b7 NGC 3351",
+"maj": 7.23,
+"mnr": 4.45,
+"dec": 11.703805555555554,
+"ra": 10.732694444444444,
+"type": "Galaxy"
+},
+{
+"id": "M96",
+"name": "M96",
+"cat": "M96 \u00b7 NGC 3368",
+"maj": 8.26,
+"mnr": 5.51,
+"dec": 11.819944444444443,
+"ra": 10.779372222222223,
+"type": "Galaxy"
+},
+{
+"id": "M97",
+"name": "Owl",
+"cat": "M97 \u00b7 NGC 3587",
+"maj": 3.4,
+"mnr": 3.3,
+"dec": 55.01902777777778,
+"ra": 11.24658611111111,
+"type": "Planetary"
+},
+{
+"id": "M98",
+"name": "M98",
+"cat": "M98 \u00b7 NGC 4192",
+"maj": 11.04,
+"mnr": 2.66,
+"dec": 14.900333333333334,
+"ra": 12.230080555555556,
+"type": "Galaxy"
+},
+{
+"id": "M99",
+"name": "M99",
+"cat": "M99 \u00b7 NGC 4254",
+"maj": 5.04,
+"mnr": 4.74,
+"dec": 14.416500000000003,
+"ra": 12.313777777777778,
+"type": "Galaxy"
+},
+{
+"id": "M100",
+"name": "M100",
+"cat": "M100 \u00b7 NGC 4321",
+"maj": 6.1,
+"mnr": 5.62,
+"dec": 15.821805555555553,
+"ra": 12.381897222222223,
+"type": "Galaxy"
+},
+{
+"id": "M101",
+"name": "Pinwheel",
+"cat": "M101 \u00b7 NGC 5457",
+"maj": 29,
+"mnr": 27,
+"dec": 54.348944444444456,
+"ra": 14.053483333333334,
+"type": "Galaxy"
+},
+{
+"id": "M102",
+"name": "Spindle",
+"cat": "M102 \u00b7 NGC 5866",
+"maj": 6.31,
+"mnr": 2.72,
+"dec": 55.76322222222223,
+"ra": 15.108194444444445,
+"type": "Galaxy"
+},
+{
+"id": "M103",
+"name": "M103",
+"cat": "M103 \u00b7 NGC 581",
+"maj": 4.5,
+"mnr": null,
+"dec": 60.658,
+"ra": 1.5560583333333333,
+"type": "Open cluster"
+},
+{
+"id": "M104",
+"name": "Sombrero",
+"cat": "M104 \u00b7 NGC 4594",
+"maj": 8.45,
+"mnr": 4.91,
+"dec": -11.623055555555556,
+"ra": 12.666508333333333,
+"type": "Galaxy"
+},
+{
+"id": "M105",
+"name": "M105",
+"cat": "M105 \u00b7 NGC 3379",
+"maj": 4.89,
+"mnr": 4.25,
+"dec": 12.58161111111111,
+"ra": 10.797108333333334,
+"type": "Galaxy"
+},
+{
+"id": "M106",
+"name": "M106",
+"cat": "M106 \u00b7 NGC 4258",
+"maj": 16.98,
+"mnr": 7.24,
+"dec": 47.30397222222222,
+"ra": 12.315972222222223,
+"type": "Galaxy"
+},
+{
+"id": "M107",
+"name": "M107",
+"cat": "M107 \u00b7 NGC 6171",
+"maj": 7.8,
+"mnr": null,
+"dec": -13.053638888888889,
+"ra": 16.5422,
+"type": "Globular"
+},
+{
+"id": "M108",
+"name": "Surfboard",
+"cat": "M108 \u00b7 NGC 3556",
+"maj": 3.98,
+"mnr": 1.66,
+"dec": 55.67411111111111,
+"ra": 11.191936111111112,
+"type": "Galaxy"
+},
+{
+"id": "M109",
+"name": "M109",
+"cat": "M109 \u00b7 NGC 3992",
+"maj": 8.07,
+"mnr": 5.64,
+"dec": 53.37452777777778,
+"ra": 11.959994444444444,
+"type": "Galaxy"
+},
+{
+"id": "M110",
+"name": "M110",
+"cat": "M110 \u00b7 NGC 205",
+"maj": 16.22,
+"mnr": 9.59,
+"dec": 41.68530555555555,
+"ra": 0.6728,
+"type": "Galaxy"
+},
+{
+"id": "C1",
+"name": "NGC 188",
+"cat": "C1 \u00b7 NGC 188",
+"maj": 15,
+"mnr": 15,
+"dec": 85.26963888888889,
+"ra": 0.7909805555555556,
+"type": "Open cluster"
+},
+{
+"id": "C2",
+"name": "Bow-Tie",
+"cat": "C2 \u00b7 NGC 40",
+"maj": 0.8,
+"mnr": null,
+"dec": 72.52194444444444,
+"ra": 0.21695277777777777,
+"type": "Planetary"
+},
+{
+"id": "C3",
+"name": "NGC 4236",
+"cat": "C3 \u00b7 NGC 4236",
+"maj": 23.5,
+"mnr": 6.85,
+"dec": 69.46258333333334,
+"ra": 12.278366666666667,
+"type": "Galaxy"
+},
+{
+"id": "C4",
+"name": "Iris",
+"cat": "C4 \u00b7 NGC 7023",
+"maj": 18,
+"mnr": 18,
+"dec": 68.16955555555556,
+"ra": 21.02656111111111,
+"type": "Nebula"
+},
+{
+"id": "C5",
+"name": "Hidden Galaxy",
+"cat": "C5 \u00b7 IC 342",
+"maj": 19.77,
+"mnr": 18.79,
+"dec": 68.09636111111111,
+"ra": 3.7801388888888887,
+"type": "Galaxy"
+},
+{
+"id": "C6",
+"name": "Cat's Eye",
+"cat": "C6 \u00b7 NGC 6543",
+"maj": 0.9,
+"mnr": null,
+"dec": 66.63319444444444,
+"ra": 17.975941666666664,
+"type": "Planetary"
+},
+{
+"id": "C7",
+"name": "NGC 2403",
+"cat": "C7 \u00b7 NGC 2403",
+"maj": 19.95,
+"mnr": 10.07,
+"dec": 65.60255555555555,
+"ra": 7.614277777777778,
+"type": "Galaxy"
+},
+{
+"id": "C8",
+"name": "NGC 559",
+"cat": "C8 \u00b7 NGC 559",
+"maj": 7,
+"mnr": 7,
+"dec": 63.30144444444444,
+"ra": 1.4925472222222222,
+"type": "Open cluster"
+},
+{
+"id": "C9",
+"name": "Cave",
+"cat": "C9 \u00b7 Sh2-155",
+"maj": 50,
+"mnr": 30,
+"dec": null,
+"ra": null,
+"type": "Nebula"
+},
+{
+"id": "C10",
+"name": "NGC 663",
+"cat": "C10 \u00b7 NGC 663",
+"maj": 16,
+"mnr": 16,
+"dec": 61.21819444444446,
+"ra": 1.7711249999999998,
+"type": "Open cluster"
+},
+{
+"id": "C11",
+"name": "Bubble",
+"cat": "C11 \u00b7 NGC 7635",
+"maj": 15,
+"mnr": 8,
+"dec": 61.21236111111112,
+"ra": 23.346,
+"type": "Nebula"
+},
+{
+"id": "C12",
+"name": "Fireworks",
+"cat": "C12 \u00b7 NGC 6946",
+"maj": 11.4,
+"mnr": 10.84,
+"dec": 60.15391666666667,
+"ra": 20.5812,
+"type": "Galaxy"
+},
+{
+"id": "C13",
+"name": "Owl Cluster",
+"cat": "C13 \u00b7 NGC 457",
+"maj": 13,
+"mnr": 13,
+"dec": 58.29069444444443,
+"ra": 1.325736111111111,
+"type": "Open cluster"
+},
+{
+"id": "C14",
+"name": "Double Cluster",
+"cat": "C14 \u00b7 NGC 869",
+"maj": 60,
+"mnr": 30,
+"dec": 57.11725,
+"ra": 2.3162666666666665,
+"type": "Open cluster"
+},
+{
+"id": "C15",
+"name": "Blinking Planetary",
+"cat": "C15 \u00b7 NGC 6826",
+"maj": 0.42,
+"mnr": null,
+"dec": 50.52502777777778,
+"ra": 19.746697222222224,
+"type": "Planetary"
+},
+{
+"id": "C16",
+"name": "NGC 7243",
+"cat": "C16 \u00b7 NGC 7243",
+"maj": 21,
+"mnr": 21,
+"dec": 49.8975,
+"ra": 22.252383333333334,
+"type": "Open cluster"
+},
+{
+"id": "C17",
+"name": "NGC 147",
+"cat": "C17 \u00b7 NGC 147",
+"maj": 9.4,
+"mnr": 5.41,
+"dec": 48.50875,
+"ra": 0.5533666666666667,
+"type": "Galaxy"
+},
+{
+"id": "C18",
+"name": "NGC 185",
+"cat": "C18 \u00b7 NGC 185",
+"maj": 12.94,
+"mnr": 10.76,
+"dec": 48.33738888888889,
+"ra": 0.6494361111111111,
+"type": "Galaxy"
+},
+{
+"id": "C19",
+"name": "Cocoon",
+"cat": "C19 \u00b7 IC 5146",
+"maj": 12,
+"mnr": 12,
+"dec": 47.26691666666667,
+"ra": 21.89132222222222,
+"type": "Nebula"
+},
+{
+"id": "C20",
+"name": "North America",
+"cat": "C20 \u00b7 NGC 7000",
+"maj": 120,
+"mnr": 100,
+"dec": 44.528777777777776,
+"ra": 20.988094444444446,
+"type": "Nebula"
+},
+{
+"id": "C21",
+"name": "NGC 4449",
+"cat": "C21 \u00b7 NGC 4449",
+"maj": 4.66,
+"mnr": 2.71,
+"dec": 44.09363888888889,
+"ra": 12.46975,
+"type": "Galaxy"
+},
+{
+"id": "C22",
+"name": "Blue Snowball",
+"cat": "C22 \u00b7 NGC 7662",
+"maj": 0.28,
+"mnr": null,
+"dec": 42.53494444444444,
+"ra": 23.43163888888889,
+"type": "Planetary"
+},
+{
+"id": "C23",
+"name": "NGC 891",
+"cat": "C23 \u00b7 NGC 891",
+"maj": 13.03,
+"mnr": 3.03,
+"dec": 42.349138888888895,
+"ra": 2.3759472222222224,
+"type": "Galaxy"
+},
+{
+"id": "C24",
+"name": "Perseus A",
+"cat": "C24 \u00b7 NGC 1275",
+"maj": 2.16,
+"mnr": 1.45,
+"dec": 41.511694444444444,
+"ra": 3.3300444444444444,
+"type": "Galaxy"
+},
+{
+"id": "C25",
+"name": "Intergalactic Wanderer",
+"cat": "C25 \u00b7 NGC 2419",
+"maj": 4.5,
+"mnr": null,
+"dec": 38.87997222222222,
+"ra": 7.635541666666666,
+"type": "Globular"
+},
+{
+"id": "C26",
+"name": "NGC 4244",
+"cat": "C26 \u00b7 NGC 4244",
+"maj": 16.22,
+"mnr": 7.24,
+"dec": 37.807111111111105,
+"ra": 12.291572222222221,
+"type": "Galaxy"
+},
+{
+"id": "C27",
+"name": "Crescent",
+"cat": "C27 \u00b7 NGC 6888",
+"maj": 18,
+"mnr": 12,
+"dec": 38.354944444444456,
+"ra": 20.201819444444443,
+"type": "Nebula"
+},
+{
+"id": "C28",
+"name": "NGC 752",
+"cat": "C28 \u00b7 NGC 752",
+"maj": 75,
+"mnr": 75,
+"dec": 37.83338888888889,
+"ra": 1.9596722222222223,
+"type": "Open cluster"
+},
+{
+"id": "C29",
+"name": "NGC 5005",
+"cat": "C29 \u00b7 NGC 5005",
+"maj": 4.82,
+"mnr": 1.52,
+"dec": 37.059194444444444,
+"ra": 13.182286111111111,
+"type": "Galaxy"
+},
+{
+"id": "C30",
+"name": "NGC 7331",
+"cat": "C30 \u00b7 NGC 7331",
+"maj": 9.27,
+"mnr": 3.76,
+"dec": 34.415527777777775,
+"ra": 22.617780555555555,
+"type": "Galaxy"
+},
+{
+"id": "C31",
+"name": "Flaming Star",
+"cat": "C31 \u00b7 IC 405",
+"maj": 37,
+"mnr": 19,
+"dec": 34.356166666666674,
+"ra": 5.274855555555556,
+"type": "Nebula"
+},
+{
+"id": "C32",
+"name": "Whale",
+"cat": "C32 \u00b7 NGC 4631",
+"maj": 14.45,
+"mnr": 2.2,
+"dec": 32.5415,
+"ra": 12.702224999999999,
+"type": "Galaxy"
+},
+{
+"id": "C33",
+"name": "Eastern Veil",
+"cat": "C33 \u00b7 NGC 6992",
+"maj": 60,
+"mnr": 8,
+"dec": 31.74275,
+"ra": 20.938630555555555,
+"type": "SNR"
+},
+{
+"id": "C34",
+"name": "Western Veil",
+"cat": "C34 \u00b7 NGC 6960",
+"maj": 70,
+"mnr": 6,
+"dec": 30.59513888888889,
+"ra": 20.76616111111111,
+"type": "SNR"
+},
+{
+"id": "C35",
+"name": "NGC 4889",
+"cat": "C35 \u00b7 NGC 4889",
+"maj": 2.59,
+"mnr": 1.68,
+"dec": 27.976999999999997,
+"ra": 13.002258333333334,
+"type": "Galaxy"
+},
+{
+"id": "C36",
+"name": "NGC 4559",
+"cat": "C36 \u00b7 NGC 4559",
+"maj": 10.57,
+"mnr": 4.82,
+"dec": 27.96,
+"ra": 12.599347222222223,
+"type": "Galaxy"
+},
+{
+"id": "C37",
+"name": "NGC 6885",
+"cat": "C37 \u00b7 NGC 6885",
+"maj": 20,
+"mnr": 20,
+"dec": 26.488805555555558,
+"ra": 20.19885,
+"type": "Open cluster"
+},
+{
+"id": "C38",
+"name": "Needle",
+"cat": "C38 \u00b7 NGC 4565",
+"maj": 16.75,
+"mnr": 2.89,
+"dec": 25.98766666666667,
+"ra": 12.605772222222221,
+"type": "Galaxy"
+},
+{
+"id": "C39",
+"name": "Eskimo",
+"cat": "C39 \u00b7 NGC 2392",
+"maj": 0.86,
+"mnr": null,
+"dec": 20.91183333333333,
+"ra": 7.486322222222222,
+"type": "Planetary"
+},
+{
+"id": "C40",
+"name": "NGC 3626",
+"cat": "C40 \u00b7 NGC 3626",
+"maj": 2.94,
+"mnr": 1.94,
+"dec": 18.356833333333334,
+"ra": 11.334391666666667,
+"type": "Galaxy"
+},
+{
+"id": "C41",
+"name": "Hyades",
+"cat": "C41 \u00b7 Mel025",
+"maj": 330,
+"mnr": 330,
+"dec": null,
+"ra": null,
+"type": "Nebula"
+},
+{
+"id": "C42",
+"name": "NGC 7006",
+"cat": "C42 \u00b7 NGC 7006",
+"maj": 4.2,
+"mnr": null,
+"dec": 16.187527777777778,
+"ra": 21.024791666666665,
+"type": "Globular"
+},
+{
+"id": "C43",
+"name": "NGC 7814",
+"cat": "C43 \u00b7 NGC 7814",
+"maj": 4.37,
+"mnr": 1.88,
+"dec": 16.145416666666666,
+"ra": 0.054136111111111114,
+"type": "Galaxy"
+},
+{
+"id": "C44",
+"name": "NGC 7479",
+"cat": "C44 \u00b7 NGC 7479",
+"maj": 3.65,
+"mnr": 2.72,
+"dec": 12.322888888888889,
+"ra": 23.082402777777776,
+"type": "Galaxy"
+},
+{
+"id": "C45",
+"name": "NGC 5248",
+"cat": "C45 \u00b7 NGC 5248",
+"maj": 4.07,
+"mnr": 2.38,
+"dec": 8.885166666666667,
+"ra": 13.62556111111111,
+"type": "Galaxy"
+},
+{
+"id": "C46",
+"name": "Hubble's Var. Neb.",
+"cat": "C46 \u00b7 NGC 2261",
+"maj": 2,
+"mnr": 1,
+"dec": 8.744333333333332,
+"ra": 6.652641666666667,
+"type": "Nebula"
+},
+{
+"id": "C47",
+"name": "NGC 6934",
+"cat": "C47 \u00b7 NGC 6934",
+"maj": 5.4,
+"mnr": null,
+"dec": 7.404111111111112,
+"ra": 20.569858333333332,
+"type": "Globular"
+},
+{
+"id": "C48",
+"name": "NGC 2775",
+"cat": "C48 \u00b7 NGC 2775",
+"maj": 4.25,
+"mnr": 3.36,
+"dec": 7.037944444444444,
+"ra": 9.172255555555555,
+"type": "Galaxy"
+},
+{
+"id": "C49",
+"name": "Rosette",
+"cat": "C49 \u00b7 NGC 2237",
+"maj": 80,
+"mnr": 80,
+"dec": 5.049166666666666,
+"ra": 6.515169444444444,
+"type": "Nebula"
+},
+{
+"id": "C50",
+"name": "Satellite Cl.",
+"cat": "C50 \u00b7 NGC 2244",
+"maj": 24,
+"mnr": 24,
+"dec": 4.942944444444445,
+"ra": 6.5321,
+"type": "Nebula"
+},
+{
+"id": "C51",
+"name": "IC 1613",
+"cat": "C51 \u00b7 IC 1613",
+"maj": 19,
+"mnr": 17,
+"dec": 2.117777777777778,
+"ra": 1.0799416666666666,
+"type": "Galaxy"
+},
+{
+"id": "C52",
+"name": "NGC 4697",
+"cat": "C52 \u00b7 NGC 4697",
+"maj": 7.14,
+"mnr": 4.16,
+"dec": -5.80075,
+"ra": 12.809966666666668,
+"type": "Galaxy"
+},
+{
+"id": "C53",
+"name": "Spindle",
+"cat": "C53 \u00b7 NGC 3115",
+"maj": 7.1,
+"mnr": 3.01,
+"dec": -7.718583333333334,
+"ra": 10.087216666666666,
+"type": "Galaxy"
+},
+{
+"id": "C54",
+"name": "NGC 2506",
+"cat": "C54 \u00b7 NGC 2506",
+"maj": 12,
+"mnr": 12,
+"dec": -10.769638888888888,
+"ra": 8.000494444444444,
+"type": "Open cluster"
+},
+{
+"id": "C55",
+"name": "Saturn Neb.",
+"cat": "C55 \u00b7 NGC 7009",
+"maj": 0.7,
+"mnr": 0.52,
+"dec": -11.363249999999999,
+"ra": 21.06966388888889,
+"type": "Planetary"
+},
+{
+"id": "C56",
+"name": "Skull",
+"cat": "C56 \u00b7 NGC 246",
+"maj": 4.08,
+"mnr": null,
+"dec": -11.871944444444447,
+"ra": 0.7842666666666667,
+"type": "Planetary"
+},
+{
+"id": "C57",
+"name": "Barnard's Gal.",
+"cat": "C57 \u00b7 NGC 6822",
+"maj": 17.38,
+"mnr": 16.75,
+"dec": -14.803444444444446,
+"ra": 19.749372222222224,
+"type": "Galaxy"
+},
+{
+"id": "C58",
+"name": "NGC 2360",
+"cat": "C58 \u00b7 NGC 2360",
+"maj": 13,
+"mnr": 13,
+"dec": -15.641305555555554,
+"ra": 7.295311111111111,
+"type": "Open cluster"
+},
+{
+"id": "C59",
+"name": "Ghost of Jupiter",
+"cat": "C59 \u00b7 NGC 3242",
+"maj": 0.42,
+"mnr": null,
+"dec": -18.642222222222223,
+"ra": 10.4128,
+"type": "Planetary"
+},
+{
+"id": "C60",
+"name": "Antennae",
+"cat": "C60 + C61 \u00b7 NGC 4038",
+"maj": 5.42,
+"mnr": 3.78,
+"dec": -18.867611111111113,
+"ra": 12.031391666666668,
+"type": "Galaxy"
+},
+{
+"id": "C62",
+"name": "NGC 247",
+"cat": "C62 \u00b7 NGC 247",
+"maj": 19.68,
+"mnr": 5.55,
+"dec": -20.760388888888894,
+"ra": 0.7857083333333333,
+"type": "Galaxy"
+},
+{
+"id": "C63",
+"name": "Helix",
+"cat": "C63 \u00b7 NGC 7293",
+"maj": 25,
+"mnr": 25,
+"dec": -20.837333333333337,
+"ra": 22.494047222222225,
+"type": "Planetary"
+},
+{
+"id": "C64",
+"name": "Tau CMa Cl.",
+"cat": "C64 \u00b7 NGC 2362",
+"maj": 8,
+"mnr": 8,
+"dec": -24.954194444444443,
+"ra": 7.3115194444444445,
+"type": "Open cluster"
+},
+{
+"id": "C65",
+"name": "Sculptor",
+"cat": "C65 \u00b7 NGC 253",
+"maj": 28,
+"mnr": 7,
+"dec": -25.288222222222224,
+"ra": 0.7925333333333333,
+"type": "Galaxy"
+},
+{
+"id": "C66",
+"name": "NGC 5694",
+"cat": "C66 \u00b7 NGC 5694",
+"maj": 3.3,
+"mnr": null,
+"dec": -26.538333333333334,
+"ra": 14.660141666666666,
+"type": "Globular"
+},
+{
+"id": "C67",
+"name": "NGC 1097",
+"cat": "C67 \u00b7 NGC 1097",
+"maj": 10.57,
+"mnr": 6.44,
+"dec": -30.27488888888889,
+"ra": 2.771958333333333,
+"type": "Galaxy"
+},
+{
+"id": "C68",
+"name": "NGC 6729",
+"cat": "C68 \u00b7 NGC 6729",
+"maj": 4,
+"mnr": 2,
+"dec": -36.957638888888894,
+"ra": 19.032055555555555,
+"type": "Nebula"
+},
+{
+"id": "C69",
+"name": "Bug Neb.",
+"cat": "C69 \u00b7 NGC 6302",
+"maj": 3,
+"mnr": 1,
+"dec": -37.10313888888889,
+"ra": 17.229063888888888,
+"type": "Planetary"
+},
+{
+"id": "C70",
+"name": "NGC 300",
+"cat": "C70 \u00b7 NGC 300",
+"maj": 19.41,
+"mnr": 13.06,
+"dec": -37.68438888888888,
+"ra": 0.9148555555555555,
+"type": "Galaxy"
+},
+{
+"id": "C71",
+"name": "NGC 2477",
+"cat": "C71 \u00b7 NGC 2477",
+"maj": 27,
+"mnr": 27,
+"dec": -38.53325,
+"ra": 7.869383333333333,
+"type": "Open cluster"
+},
+{
+"id": "C72",
+"name": "NGC 55",
+"cat": "C72 \u00b7 NGC 55",
+"maj": 29.85,
+"mnr": 3.05,
+"dec": -39.196638888888884,
+"ra": 0.24822222222222223,
+"type": "Galaxy"
+},
+{
+"id": "C73",
+"name": "NGC 1851",
+"cat": "C73 \u00b7 NGC 1851",
+"maj": 9.0,
+"mnr": null,
+"dec": -40.04661111111111,
+"ra": 5.235202777777777,
+"type": "Globular"
+},
+{
+"id": "C74",
+"name": "Eight-Burst",
+"cat": "C74 \u00b7 NGC 3132",
+"maj": 0.5,
+"mnr": null,
+"dec": -40.43658333333333,
+"ra": 10.117147222222222,
+"type": "Planetary"
+},
+{
+"id": "C75",
+"name": "NGC 6124",
+"cat": "C75 \u00b7 NGC 6124",
+"maj": 29,
+"mnr": 29,
+"dec": -40.65369444444444,
+"ra": 16.42223888888889,
+"type": "Open cluster"
+},
+{
+"id": "C76",
+"name": "NGC 6231",
+"cat": "C76 \u00b7 NGC 6231",
+"maj": 15,
+"mnr": 15,
+"dec": -41.824250000000006,
+"ra": 16.903033333333333,
+"type": "Open cluster"
+},
+{
+"id": "C77",
+"name": "Centaurus A",
+"cat": "C77 \u00b7 NGC 5128",
+"maj": 25.88,
+"mnr": 19.77,
+"dec": -43.01911111111111,
+"ra": 13.424338888888888,
+"type": "Galaxy"
+},
+{
+"id": "C78",
+"name": "NGC 6541",
+"cat": "C78 \u00b7 NGC 6541",
+"maj": 7.5,
+"mnr": null,
+"dec": -43.71588888888889,
+"ra": 18.133980555555556,
+"type": "Globular"
+},
+{
+"id": "C79",
+"name": "NGC 3201",
+"cat": "C79 \u00b7 NGC 3201",
+"maj": 9.6,
+"mnr": null,
+"dec": -46.41122222222222,
+"ra": 10.293544444444445,
+"type": "Globular"
+},
+{
+"id": "C80",
+"name": "Omega Cen",
+"cat": "C80 \u00b7 NGC 5139",
+"maj": 36,
+"mnr": 36,
+"dec": -47.47686111111112,
+"ra": 13.446080555555556,
+"type": "Globular"
+},
+{
+"id": "C81",
+"name": "NGC 6352",
+"cat": "C81 \u00b7 NGC 6352",
+"maj": 7.2,
+"mnr": null,
+"dec": -48.422694444444446,
+"ra": 17.424766666666667,
+"type": "Globular"
+},
+{
+"id": "C82",
+"name": "NGC 6193",
+"cat": "C82 \u00b7 NGC 6193",
+"maj": 15,
+"mnr": 15,
+"dec": -48.76252777777778,
+"ra": 16.68895277777778,
+"type": "Open cluster"
+},
+{
+"id": "C83",
+"name": "NGC 4945",
+"cat": "C83 \u00b7 NGC 4945",
+"maj": 23.33,
+"mnr": 4.03,
+"dec": -49.468222222222224,
+"ra": 13.090966666666667,
+"type": "Galaxy"
+},
+{
+"id": "C84",
+"name": "NGC 5286",
+"cat": "C84 \u00b7 NGC 5286",
+"maj": 6.6,
+"mnr": null,
+"dec": -51.373472222222226,
+"ra": 13.77405,
+"type": "Globular"
+},
+{
+"id": "C85",
+"name": "Omicron Vel",
+"cat": "C85 \u00b7 IC 2391",
+"maj": 50,
+"mnr": 50,
+"dec": -53.03547222222222,
+"ra": 8.675522222222222,
+"type": "Open cluster"
+},
+{
+"id": "C86",
+"name": "NGC 6397",
+"cat": "C86 \u00b7 NGC 6397",
+"maj": 15.3,
+"mnr": null,
+"dec": -53.67369444444444,
+"ra": 17.678155555555556,
+"type": "Globular"
+},
+{
+"id": "C87",
+"name": "NGC 1261",
+"cat": "C87 \u00b7 NGC 1261",
+"maj": 5.1,
+"mnr": null,
+"dec": -55.21680555555556,
+"ra": 3.2042611111111112,
+"type": "Globular"
+},
+{
+"id": "C88",
+"name": "NGC 5823",
+"cat": "C88 \u00b7 NGC 5823",
+"maj": 10,
+"mnr": 10,
+"dec": -55.603750000000005,
+"ra": 15.091841666666667,
+"type": "Open cluster"
+},
+{
+"id": "C89",
+"name": "NGC 6087",
+"cat": "C89 \u00b7 NGC 6087",
+"maj": 14,
+"mnr": 14,
+"dec": -57.93458333333333,
+"ra": 16.31405,
+"type": "Open cluster"
+},
+{
+"id": "C90",
+"name": "NGC 2867",
+"cat": "C90 \u00b7 NGC 2867",
+"maj": 0.23,
+"mnr": null,
+"dec": -58.31166666666666,
+"ra": 9.35693611111111,
+"type": "Planetary"
+},
+{
+"id": "C91",
+"name": "NGC 3532",
+"cat": "C91 \u00b7 NGC 3532",
+"maj": 55,
+"mnr": 55,
+"dec": -58.7705,
+"ra": 11.096616666666668,
+"type": "Open cluster"
+},
+{
+"id": "C92",
+"name": "Eta Carinae",
+"cat": "C92 \u00b7 NGC 3372",
+"maj": 120,
+"mnr": 120,
+"dec": -59.86669444444445,
+"ra": 10.752369444444444,
+"type": "Nebula"
+},
+{
+"id": "C93",
+"name": "NGC 6752",
+"cat": "C93 \u00b7 NGC 6752",
+"maj": 13.2,
+"mnr": null,
+"dec": -59.981861111111115,
+"ra": 19.181050000000003,
+"type": "Globular"
+},
+{
+"id": "C94",
+"name": "Jewel Box",
+"cat": "C94 \u00b7 NGC 4755",
+"maj": 10,
+"mnr": 10,
+"dec": -60.35630555555556,
+"ra": 12.893633333333334,
+"type": "Open cluster"
+},
+{
+"id": "C95",
+"name": "NGC 6025",
+"cat": "C95 \u00b7 NGC 6025",
+"maj": 12,
+"mnr": 12,
+"dec": -60.43136111111111,
+"ra": 16.054941666666668,
+"type": "Open cluster"
+},
+{
+"id": "C96",
+"name": "NGC 2516",
+"cat": "C96 \u00b7 NGC 2516",
+"maj": 30,
+"mnr": 30,
+"dec": -60.75347222222223,
+"ra": 7.968627777777778,
+"type": "Open cluster"
+},
+{
+"id": "C97",
+"name": "NGC 3766",
+"cat": "C97 \u00b7 NGC 3766",
+"maj": 12,
+"mnr": 12,
+"dec": -61.60516666666667,
+"ra": 11.603997222222223,
+"type": "Open cluster"
+},
+{
+"id": "C98",
+"name": "NGC 4609",
+"cat": "C98 \u00b7 NGC 4609",
+"maj": 5,
+"mnr": 5,
+"dec": -62.99575,
+"ra": 12.704675,
+"type": "Open cluster"
+},
+{
+"id": "C99",
+"name": "Coalsack",
+"cat": "C99 \u00b7 Coalsack",
+"maj": 420,
+"mnr": 300,
+"dec": null,
+"ra": null,
+"type": "Nebula"
+},
+{
+"id": "C100",
+"name": "IC 2944",
+"cat": "C100 \u00b7 IC 2944",
+"maj": 15,
+"mnr": 10,
+"dec": -63.019833333333324,
+"ra": 11.596369444444445,
+"type": "Nebula"
+},
+{
+"id": "C101",
+"name": "NGC 6744",
+"cat": "C101 \u00b7 NGC 6744",
+"maj": 15.67,
+"mnr": 9.75,
+"dec": -63.85752777777778,
+"ra": 19.162805555555554,
+"type": "Galaxy"
+},
+{
+"id": "C102",
+"name": "Southern Pleiades",
+"cat": "C102 \u00b7 IC 2602",
+"maj": 50,
+"mnr": 50,
+"dec": -64.39419444444445,
+"ra": 10.715963888888888,
+"type": "Open cluster"
+},
+{
+"id": "C103",
+"name": "Tarantula",
+"cat": "C103 \u00b7 NGC 2070",
+"maj": 40,
+"mnr": 25,
+"dec": -69.10088888888889,
+"ra": 5.645099999999999,
+"type": "Nebula"
+},
+{
+"id": "C104",
+"name": "NGC 362",
+"cat": "C104 \u00b7 NGC 362",
+"maj": 8.7,
+"mnr": null,
+"dec": -70.84822222222222,
+"ra": 1.0539527777777777,
+"type": "Globular"
+},
+{
+"id": "C105",
+"name": "NGC 4833",
+"cat": "C105 \u00b7 NGC 4833",
+"maj": 8.4,
+"mnr": null,
+"dec": -70.87458333333333,
+"ra": 12.993038888888888,
+"type": "Globular"
+},
+{
+"id": "C106",
+"name": "47 Tuc",
+"cat": "C106 \u00b7 NGC 104",
+"maj": 31.8,
+"mnr": null,
+"dec": -72.08144444444444,
+"ra": 0.4014888888888889,
+"type": "Globular"
+},
+{
+"id": "C107",
+"name": "NGC 6101",
+"cat": "C107 \u00b7 NGC 6101",
+"maj": 4.5,
+"mnr": null,
+"dec": -72.20155555555556,
+"ra": 16.430158333333335,
+"type": "Globular"
+},
+{
+"id": "C108",
+"name": "NGC 4372",
+"cat": "C108 \u00b7 NGC 4372",
+"maj": 12.0,
+"mnr": null,
+"dec": -72.65908333333334,
+"ra": 12.429272222222222,
+"type": "Globular"
+},
+{
+"id": "C109",
+"name": "NGC 3195",
+"cat": "C109 \u00b7 NGC 3195",
+"maj": 0.6,
+"mnr": 0.6,
+"dec": -80.85858333333333,
+"ra": 10.155827777777779,
+"type": "Planetary"
+},
+{
+"id": "X1",
+"name": "Heart + Soul",
+"cat": "IC 1805+1848",
+"maj": 300,
+"mnr": 120,
+"dec": 61.5,
+"ra": 2.85,
+"type": "Framing"
+},
+{
+"id": "X2",
+"name": "Sadr region",
+"cat": "IC 1318",
+"maj": 240,
+"mnr": 180,
+"dec": 40.3,
+"ra": 20.37,
+"type": "Framing"
+},
+{
+"id": "X3",
+"name": "Orion belt to sword",
+"cat": "B33 + M42",
+"maj": 230,
+"mnr": 100,
+"dec": -3.5,
+"ra": 5.62,
+"type": "Framing"
+},
+{
+"id": "X4",
+"name": "Veil complete",
+"cat": "C33 + C34",
+"maj": 180,
+"mnr": 180,
+"dec": 31.0,
+"ra": 20.85,
+"type": "Framing"
+},
+{
+"id": "X5",
+"name": "Spaghetti",
+"cat": "Sh2-240",
+"maj": 180,
+"mnr": 180,
+"dec": 28.0,
+"ra": 5.67,
+"type": "Nebula"
+},
+{
+"id": "X6",
+"name": "Witch Head",
+"cat": "IC 2118",
+"maj": 180,
+"mnr": 60,
+"dec": -7.2,
+"ra": 5.03,
+"type": "Nebula"
+},
+{
+"id": "X7",
+"name": "Elephant's Trunk",
+"cat": "IC 1396",
+"maj": 170,
+"mnr": 140,
+"dec": 57.5,
+"ra": 21.65,
+"type": "Nebula"
+},
+{
+"id": "X8",
+"name": "Eagle + Omega",
+"cat": "M16 + M17",
+"maj": 170,
+"mnr": 60,
+"dec": -15.0,
+"ra": 18.32,
+"type": "Framing"
+},
+{
+"id": "X9",
+"name": "Heart",
+"cat": "IC 1805",
+"maj": 150,
+"mnr": 150,
+"dec": 61.5,
+"ra": 2.55,
+"type": "Nebula"
+},
+{
+"id": "X10",
+"name": "Soul",
+"cat": "IC 1848",
+"maj": 150,
+"mnr": 75,
+"dec": 60.4,
+"ra": 2.92,
+"type": "Nebula"
+},
+{
+"id": "X11",
+"name": "California",
+"cat": "NGC 1499",
+"maj": 150,
+"mnr": 40,
+"dec": 36.4,
+"ra": 4.05,
+"type": "Nebula"
+},
+{
+"id": "X12",
+"name": "Lagoon + Trifid",
+"cat": "M8 + M20",
+"maj": 150,
+"mnr": 90,
+"dec": -23.5,
+"ra": 18.05,
+"type": "Framing"
+},
+{
+"id": "X13",
+"name": "Seagull",
+"cat": "IC 2177",
+"maj": 120,
+"mnr": 90,
+"dec": -10.6,
+"ra": 7.07,
+"type": "Nebula"
+},
+{
+"id": "X14",
+"name": "Markarian's Chain",
+"cat": "M84 / M86 +",
+"maj": 90,
+"mnr": 40,
+"dec": 13.0,
+"ra": 12.45,
+"type": "Framing"
+},
+{
+"id": "X15",
+"name": "Cone / Christmas Tree",
+"cat": "NGC 2264",
+"maj": 60,
+"mnr": 60,
+"dec": 9.9,
+"ra": 6.68,
+"type": "Nebula"
+},
+{
+"id": "X16",
+"name": "Bode's + Cigar",
+"cat": "M81 + M82",
+"maj": 60,
+"mnr": 35,
+"dec": 69.3,
+"ra": 9.93,
+"type": "Framing"
+},
+{
+"id": "X17",
+"name": "Jellyfish",
+"cat": "IC 443",
+"maj": 50,
+"mnr": 50,
+"dec": 22.5,
+"ra": 6.28,
+"type": "SNR"
+},
+{
+"id": "X18",
+"name": "Leo Triplet",
+"cat": "M65/66 + NGC 3628",
+"maj": 50,
+"mnr": 35,
+"dec": 13.3,
+"ra": 11.32,
+"type": "Framing"
+},
+{
+"id": "X19",
+"name": "Monkey Head",
+"cat": "NGC 2174",
+"maj": 40,
+"mnr": 30,
+"dec": 20.5,
+"ra": 6.15,
+"type": "Nebula"
+},
+{
+"id": "X20",
+"name": "Pacman",
+"cat": "NGC 281",
+"maj": 35,
+"mnr": 30,
+"dec": 56.6,
+"ra": 0.88,
+"type": "Nebula"
+},
+{
+"id": "X21",
+"name": "Wizard",
+"cat": "NGC 7380",
+"maj": 25,
+"mnr": 20,
+"dec": 58.1,
+"ra": 22.78,
+"type": "Nebula"
+},
+{
+"id": "X22",
+"name": "Thor's Helmet",
+"cat": "NGC 2359",
+"maj": 16,
+"mnr": 14,
+"dec": -13.2,
+"ra": 7.3,
+"type": "Nebula"
+},
+{
+"id": "X23",
+"name": "Medusa",
+"cat": "Abell 21",
+"maj": 10,
+"mnr": 10,
+"dec": 13.3,
+"ra": 7.49,
+"type": "Planetary"
+},
+{
+"id": "X24",
+"name": "Rho Ophiuchi complex",
+"cat": "IC 4604 +",
+"maj": 300,
+"mnr": 240,
+"dec": -24.0,
+"ra": 16.43,
+"type": "Nebula"
+},
+{
+"id": "X25",
+"name": "Fish Head",
+"cat": "IC 1795",
+"maj": 40,
+"mnr": 30,
+"dec": 62.1,
+"ra": 2.43,
+"type": "Nebula"
+},
+{
+"id": "X26",
+"name": "Tadpoles",
+"cat": "IC 410",
+"maj": 40,
+"mnr": 40,
+"dec": 33.5,
+"ra": 5.37,
+"type": "Nebula"
+}
+]
