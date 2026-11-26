@@ -23,24 +23,66 @@
 
   // ---------- rigs ----------
   function renderRigs() {
-    $('rig-list').innerHTML = S.rigs.map((r) => {
+    const n = S.rigs.length;
+    $('rig-list').innerHTML = S.rigs.map((r, i) => {
       const g = geo(r);
-      return `<div class="rig ${r.on ? '' : 'off'}" data-id="${r.id}">
-        <input type="checkbox" ${r.on ? 'checked' : ''} aria-label="Show ${esc(r.name)}" data-act="toggle">
+      return `<div class="rig ${r.on ? '' : 'off'}" data-id="${r.id}" draggable="true">
+        <span class="grip" aria-hidden="true" title="Drag to reorder">⋮⋮</span>
+        <label class="switch" title="${r.on ? 'Shown: click to hide this column' : 'Hidden: click to show this column'}">
+          <input type="checkbox" ${r.on ? 'checked' : ''} aria-label="Show ${esc(r.name)} column" data-act="toggle"><i></i></label>
         <div><b>${esc(r.name)}</b><div class="spec">${(g.W / 60).toFixed(2)}° × ${(g.H / 60).toFixed(2)}° · ${g.scale.toFixed(2)}″/px · f/${g.fratio.toFixed(1)}</div></div>
+        <span class="move">
+          <button class="btn small" data-act="left" aria-label="Move ${esc(r.name)} left" ${i === 0 ? 'disabled' : ''}>‹</button><button class="btn small" data-act="right" aria-label="Move ${esc(r.name)} right" ${i === n - 1 ? 'disabled' : ''}>›</button>
+        </span>
         <button class="btn small" data-act="edit">Edit</button><button class="btn small" data-act="del" aria-label="Remove ${esc(r.name)}">✕</button>
       </div>`;
     }).join('');
   }
+  function moveRig(from, to) {
+    if (from === to || from < 0 || to < 0 || to >= S.rigs.length) return;
+    const [r] = S.rigs.splice(from, 1); S.rigs.splice(to, 0, r);
+    save(); refreshAll();
+  }
   $('rig-list').addEventListener('click', (e) => {
     const el = e.target.closest('.rig'); if (!el) return;
-    const r = S.rigs.find((x) => x.id === el.dataset.id); const act = e.target.dataset.act;
+    const i = S.rigs.findIndex((x) => x.id === el.dataset.id); const r = S.rigs[i];
+    const act = e.target.closest('[data-act]')?.dataset.act;
+    if (act === 'left' || act === 'right') {
+      moveRig(i, act === 'left' ? i - 1 : i + 1);
+      $('rig-list').querySelector(`[data-id="${r.id}"] [data-act="${act}"]:not(:disabled)`)?.focus();
+      return;
+    }
     if (act === 'toggle') r.on = e.target.checked;
     else if (act === 'del') { if (!confirm(`Remove "${r.name}"?`)) return; S.rigs = S.rigs.filter((x) => x !== r); }
     else if (act === 'edit') return openForm(r);
     else return;
     save(); refreshAll();
   });
+  // Drag-and-drop reordering. Rig order is column order in the list.
+  let dragId = null;
+  const clearDrop = () => $('rig-list').querySelectorAll('.drop-before,.drop-after').forEach((x) => x.classList.remove('drop-before', 'drop-after'));
+  $('rig-list').addEventListener('dragstart', (e) => {
+    const el = e.target.closest('.rig'); if (!el) return;
+    dragId = el.dataset.id; el.classList.add('dragging');
+    e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', dragId);
+  });
+  $('rig-list').addEventListener('dragover', (e) => {
+    const el = e.target.closest('.rig'); if (!dragId || !el) return;
+    e.preventDefault(); clearDrop();
+    if (el.dataset.id === dragId) return;
+    const b = el.getBoundingClientRect();
+    el.classList.add(e.clientX < b.left + b.width / 2 ? 'drop-before' : 'drop-after');
+  });
+  $('rig-list').addEventListener('drop', (e) => {
+    const el = e.target.closest('.rig'); if (!dragId || !el) return;
+    e.preventDefault();
+    const after = el.classList.contains('drop-after');
+    const from = S.rigs.findIndex((x) => x.id === dragId);
+    let to = S.rigs.findIndex((x) => x.id === el.dataset.id) + (after ? 1 : 0);
+    if (from < to) to--;
+    dragId = null; clearDrop(); moveRig(from, to);
+  });
+  $('rig-list').addEventListener('dragend', () => { dragId = null; clearDrop(); $('rig-list').querySelectorAll('.dragging').forEach((x) => x.classList.remove('dragging')); });
 
   // ---------- rig form ----------
   let editing = null;
